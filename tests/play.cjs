@@ -54,6 +54,9 @@ async function run() {
           })
       }
       await shoot('start')
+      const source = p.locator('main a.garden-source')
+      assert(await source.isVisible())
+      assert.equal(await source.getAttribute('href'), 'https://github.com/MiraPhase/formfall-garden')
       await act('#help')
       await shoot('guide')
       assert(await p.locator('#guide').evaluate((el) => el.scrollHeight <= el.clientHeight + 1))
