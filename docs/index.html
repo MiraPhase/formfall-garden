@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#acf0f7" />
+    <title>方块花园 · 每日花阵 | Formfall Garden</title>
+    <link rel="icon" href="bud.svg" />
+    <link rel="stylesheet" href="garden.css" />
+    <script defer src="garden.js"></script>
+    <script defer src="play.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <button id="language">EN</button>
+        <div>
+          <h1></h1>
+          <p id="subtitle"></p>
+        </div>
+        <button id="help">?</button>
+      </header>
+      <section class="pot">
+        <div class="date"><time></time><span id="count"></span></div>
+        <div id="bed"></div>
+      </section>
+      <p id="notice" role="status"></p>
+      <div id="picks"></div>
+      <nav>
+        <button id="undo"></button>
+        <button id="hint"></button>
+        <button id="harvest"></button>
+      </nav>
+    </main>
+    <dialog id="guide">
+      <img src="bud.svg" width="54" alt="" />
+      <h2></h2>
+      <ol></ol>
+      <button class="green"></button>
+      <footer>
+        <a href="https://github.com/MiraPhase/formfall-garden" target="_blank" rel="noopener noreferrer"
+          >GitHub ↗</a
+        >　·　<a href="https://miraphase.github.io/mira-fm/" target="_blank" rel="noopener noreferrer"
+          >Mira FM ♫</a
+        >
+      </footer>
+    </dialog>
+    <dialog id="post">
+      <canvas width="1080" height="1350"></canvas>
+      <div><button id="back"></button><a class="green" id="save"></a></div>
+    </dialog>
+  </body>
+</html>
